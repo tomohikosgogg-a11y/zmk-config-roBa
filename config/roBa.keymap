@@ -29,13 +29,13 @@
     combos {
         compatible = "zmk,combos";
 
-        tab {
-            bindings = <&kp TAB>;
+        shift_tab2 {
+            bindings = <&kp LS(TAB)>;
             key-positions = <11 12>;
         };
 
-        shift_tab {
-            bindings = <&kp LS(TAB)>;
+        tab {
+            bindings = <&kp TAB>;
             key-positions = <12 13>;
         };
 
