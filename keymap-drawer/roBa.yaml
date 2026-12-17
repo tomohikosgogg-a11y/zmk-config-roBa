@@ -8,7 +8,7 @@ layers:
   - T
   - Y
   - U
-  - {t: I, h: SCROLL}
+  - I
   - O
   - P
   - A
@@ -20,21 +20,21 @@ layers:
   - '-'
   - H
   - J
-  - K
+  - {t: K, h: SCROLL}
   - L
-  - ''''
+  - Sft+7
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
   - V
   - B
-  - ':'
+  - ''''
   - ;
   - N
   - M
   - ','
   - .
-  - /
+  - {t: /, h: RIGHT SHIFT}
   - LCTRL
   - LEFT WIN
   - LEFT ALT
@@ -93,21 +93,21 @@ layers:
   - KP 7
   - KP 8
   - KP 9
-  - +
-  - ^
-  - '&'
-  - '~'
-  - (
-  - )
+  - Sft+;
+  - '='
+  - Sft+6
+  - Sft+=
+  - Sft+8
+  - Sft+9
   - /
   - KP 4
   - KP 5
   - KP 6
-  - '*'
+  - Sft+'
   - Ctl+Alt+KP 0
-  - _
+  - Sft+INT RO
   - '!'
-  - '@'
+  - '['
   - '#'
   - $
   - '%'
@@ -116,13 +116,13 @@ layers:
   - KP 2
   - KP 3
   - .
-  - '='
+  - Sft+-
   - {t: ▽, type: trans}
-  - '['
   - ']'
-  - '{'
-  - '}'
-  - \
+  - '#'
+  - Sft+]
+  - Sft+#
+  - INT RO
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -131,7 +131,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '|'
+  - Sft+INT YEN
   ARROW:
   - ESCAPE
   - Ctl+Sft+TAB
@@ -184,7 +184,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&mkp MB3'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -196,7 +196,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MB1'
-  - '&mkp MB3'
+  - {t: ▽, type: trans}
   - '&mkp MB2'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -228,19 +228,19 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -310,12 +310,12 @@ layers:
   - BT CLR ALL
 combos:
 - p: [11, 12]
-  k: TAB
-- p: [12, 13]
   k: Sft+TAB
+- p: [12, 13]
+  k: TAB
 - p: [11, 10]
   k: '&to_layer_0 INT_MUHENKAN'
 - p: [20, 21]
-  k: '"'
+  k: Sft+2
 - p: [24, 25]
-  k: '='
+  k: Sft+-
