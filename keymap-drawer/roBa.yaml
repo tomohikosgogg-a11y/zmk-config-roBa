@@ -22,13 +22,13 @@ layers:
   - J
   - {t: K, h: SCROLL}
   - L
-  - Sft+7
+  - ''''
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
   - V
   - B
-  - ''''
+  - ':'
   - ;
   - N
   - M
@@ -38,9 +38,9 @@ layers:
   - LCTRL
   - LEFT WIN
   - LEFT ALT
-  - {t: '&to_layer_0 INT_HENKAN', h: '6'}
+  - {t: 変換, h: 設定}
   - {t: SPACE, h: NUM}
-  - {t: '&to_layer_0 INT_MUHENKAN', h: ARROW}
+  - {t: 無変換, h: 矢印}
   - BACKSPACE
   - {t: ENTER, h: FUNCTION}
   - DEL
@@ -93,21 +93,21 @@ layers:
   - KP 7
   - KP 8
   - KP 9
-  - Sft+;
-  - '='
-  - Sft+6
-  - Sft+=
-  - Sft+8
-  - Sft+9
+  - +
+  - ^
+  - '&'
+  - '~'
+  - (
+  - )
   - /
   - KP 4
   - KP 5
   - KP 6
-  - Sft+'
+  - '*'
   - Ctl+Alt+KP 0
-  - Sft+INT RO
+  - _
   - '!'
-  - '['
+  - '@'
   - '#'
   - $
   - '%'
@@ -116,13 +116,13 @@ layers:
   - KP 2
   - KP 3
   - .
-  - Sft+-
+  - '='
   - {t: ▽, type: trans}
+  - '['
   - ']'
-  - '#'
-  - Sft+]
-  - Sft+#
-  - INT RO
+  - '{'
+  - '}'
+  - \
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -131,7 +131,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Sft+INT YEN
+  - '|'
   ARROW:
   - ESCAPE
   - Ctl+Sft+TAB
@@ -172,7 +172,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -302,7 +302,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -314,8 +314,8 @@ combos:
 - p: [12, 13]
   k: TAB
 - p: [11, 10]
-  k: '&to_layer_0 INT_MUHENKAN'
+  k: 無変換
 - p: [20, 21]
-  k: Sft+2
+  k: '"'
 - p: [24, 25]
-  k: Sft+-
+  k: '='
