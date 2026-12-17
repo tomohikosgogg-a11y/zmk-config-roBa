@@ -1,0 +1,28 @@
+# keymap-drawer の表示設定（JIS配列用）
+# キーマップの中身は変えず、絵に表示する文字だけを JIS に合わせる
+parse_config:
+  raw_binding_map:
+    # ---- 記号（JIS で実際に出る文字を表示） ----
+    "&kp LS(NUMBER_7)": "'"
+    "&kp SQT": ":"
+    "&kp LS(NUMBER_2)": '"'
+    "&kp LS(MINUS)": "="
+    "&kp LS(SEMICOLON)": "+"
+    "&kp EQUAL": "^"
+    "&kp LS(NUMBER_6)": "&"
+    "&kp LS(EQUAL)": "~"
+    "&kp LS(NUMBER_8)": "("
+    "&kp LS(NUMBER_9)": ")"
+    "&kp LS(SQT)": "*"
+    "&kp LS(INT_RO)": "_"
+    "&kp LEFT_BRACKET": "@"
+    "&kp RIGHT_BRACKET": "["
+    "&kp NON_US_HASH": "]"
+    "&kp LS(RIGHT_BRACKET)": "{"
+    "&kp LS(NON_US_HASH)": "}"
+    "&kp INT_RO": "\\"
+    "&kp LS(INT_YEN)": "|"
+    # ---- 日本語キー（わかりやすい名前で表示） ----
+    "&lt_to_layer_0 6 INT_HENKAN": {t: "変換", h: "設定"}
+    "&lt_to_layer_0 3 INT_MUHENKAN": {t: "無変換", h: "矢印"}
+    "&to_layer_0 INT_MUHENKAN": "無変換"
